@@ -1,0 +1,9 @@
+
+{
+  "name": "Wisal HRMS",
+  "description": "منصة إدارة موارد بشرية سحابية متكاملة مدعومة بالذكاء الاصطناعي ومطابقة للأمن السيبراني السعودي.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
